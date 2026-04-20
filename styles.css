@@ -1,0 +1,364 @@
+:root {
+  --primary: #ff6b00;
+  --secondary: #111111;
+  --background: #ffffff;
+  --accent: #f5c542;
+  --muted: #5e5e5e;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, sans-serif;
+  background: var(--background);
+  color: var(--secondary);
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-alt {
+  background: #f9f9f9;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.06);
+}
+
+.nav-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 74px;
+}
+
+.logo {
+  color: var(--secondary);
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  font-size: 1.15rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+.hero {
+  position: relative;
+  min-height: 88vh;
+  display: grid;
+  align-items: center;
+  background-image: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1800&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, rgba(17, 17, 17, 0.88), rgba(17, 17, 17, 0.45));
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content {
+  max-width: 650px;
+  color: #fff;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--secondary);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: clamp(2rem, 5.7vw, 3.8rem);
+  margin: 16px 0 8px;
+  line-height: 1.2;
+}
+
+.subtitle {
+  color: #ffd9be;
+  font-weight: 600;
+  font-size: clamp(1rem, 2.7vw, 1.3rem);
+}
+
+.hero-actions {
+  margin-top: 26px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(255, 107, 0, 0.28);
+}
+
+.btn-primary:hover {
+  background: #e96200;
+}
+
+.btn-outline {
+  color: var(--secondary);
+  border-color: var(--secondary);
+  background: #fff;
+}
+
+.card-grid,
+.feature-grid,
+.gallery-grid,
+.footer-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.13);
+}
+
+.icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.feature-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.feature {
+  background: #fff;
+  box-shadow: var(--shadow);
+  border-radius: 14px;
+  padding: 16px 18px;
+  font-weight: 500;
+}
+
+.admission-banner {
+  background: linear-gradient(135deg, var(--secondary), #2f2f2f);
+  color: #fff;
+  border-left: 8px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 34px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.enroll-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: grid;
+  gap: 14px;
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 30px;
+  box-shadow: var(--shadow);
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-weight: 500;
+}
+
+input,
+textarea {
+  font: inherit;
+  border: 1px solid #d5d5d5;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, 0.15);
+}
+
+.location-wrap {
+  display: grid;
+  gap: 16px;
+}
+
+iframe {
+  width: 100%;
+  min-height: 340px;
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.testimonials .card {
+  font-style: italic;
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.02);
+}
+
+.footer {
+  background: var(--secondary);
+  color: #fff;
+  padding: 52px 0;
+}
+
+.footer-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.footer a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.whatsapp-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  background: #25d366;
+  color: #fff;
+  border-radius: 50%;
+  box-shadow: 0 14px 25px rgba(0, 0, 0, 0.25);
+  font-size: 1.45rem;
+  z-index: 200;
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    min-height: 78vh;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav-content {
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .section {
+    padding: 65px 0;
+  }
+
+  .admission-banner,
+  .enroll-form {
+    padding: 20px;
+  }
+}
